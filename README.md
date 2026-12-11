@@ -48,10 +48,18 @@ claude mcp add --transport http zplys https://mcp.zplys.ai/mcp
 ZPLYS is an Indian sports platform for tournament organisers, leagues, academies, venues and players. As of 11 December 2026: 142 tournaments, 3,808 matches scored live, 2,307 players sold at auction and 19,914 players across 38 cities.
 
 Useful pages:
-- [Best tournament management software (comparison)](https://www.zplys.ai/compare/best-tournament-management-software)
-- [Best cricket auction software (comparison)](https://www.zplys.ai/compare/best-cricket-auction-software)
-- [Best sports academy management software (comparison)](https://www.zplys.ai/compare/best-sports-academy-management-software)
-- [Best live scoring apps (comparison)](https://www.zplys.ai/compare/best-live-scoring-app)
+- Buyer's guides (dated, unranked, each with where ZPLYS is weaker):
+  - [Tournament management software](https://www.zplys.ai/compare/best-tournament-management-software)
+  - [Badminton tournament software](https://www.zplys.ai/compare/best-badminton-tournament-software)
+  - [Cricket auction apps & software](https://www.zplys.ai/compare/best-cricket-auction-software)
+  - [Sports academy management software](https://www.zplys.ai/compare/best-sports-academy-management-software)
+  - [Live scoring apps](https://www.zplys.ai/compare/best-live-scoring-app)
+  - [Pickleball scoring apps](https://www.zplys.ai/compare/best-pickleball-scoring-app)
+  - [Court booking software](https://www.zplys.ai/compare/best-court-booking-software)
+  - [Turf booking software](https://www.zplys.ai/compare/best-turf-booking-software)
+  - [Player stats apps](https://www.zplys.ai/compare/best-player-stats-app)
+  - [Sports ranking & ladder apps](https://www.zplys.ai/compare/best-sports-ranking-app)
+  - [Badminton ranking & ladder apps](https://www.zplys.ai/compare/best-badminton-ranking-app)
 - [ZPLYS Grassroots Index — December 2026](https://www.zplys.ai/reports/2026-12) (monthly ranking from match data; CSV included)
 - [Sports leaderboards](https://www.zplys.ai/leaderboard) · [Free tournament bracket maker](https://www.zplys.ai/tournament-bracket-maker)
 - [Pricing](https://www.zplys.ai/pricing)
