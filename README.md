@@ -1,11 +1,14 @@
 # ZPLYS MCP connector
 
+[![ZPLYS MCP connector](https://glama.ai/mcp/connectors/ai.zplys/zplys/badges/score.svg)](https://glama.ai/mcp/connectors/ai.zplys/zplys)
+
 Live Indian grassroots sports data for AI assistants: tournaments, live scores, draws, player auctions, academies, coaches, courts and leaderboards, from [ZPLYS](https://www.zplys.ai).
 
 - **Server URL:** `https://mcp.zplys.ai/mcp` (Streamable HTTP, no sign-in, read-only)
 - **Claude:** listed in the Claude Connectors Directory as **ZPLYS**
 - **Official MCP Registry:** `ai.zplys/zplys`
 - **Docs:** https://www.zplys.ai/mcp
+- **Glama:** [browse the tools, check the quality score and test it online](https://glama.ai/mcp/connectors/ai.zplys/zplys)
 
 This repository holds documentation only. The server is hosted by ZPLYS.
 
